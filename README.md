@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Omkar Patil
+#  Hi, I'm Omkar Patil
 
 ### 💻 Computer Engineering Student | Python Developer | Machine Learning & Data Science Enthusiast
 
