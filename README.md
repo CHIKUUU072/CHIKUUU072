@@ -22,17 +22,9 @@
 
 ## 🛠️ Languages & Technologies
 
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,c,cpp,java,html,css,js,mysql,mongodb,git,github,linux,figma](https://skillicons.dev/icons?i=python,c,cpp,java,html,css,js,mysql,mongodb,git,github,linux,figma)" />
-\</p>
+\<p align="center">   \<img src="[https://skillicons.dev/icons?i=python,c,cpp,java,html,css,js,mysql,mongodb,git,github,linux,figma](https://skillicons.dev/icons?i=python,c,cpp,java,html,css,js,mysql,mongodb,git,github,linux,figma)" /> \</p>
 
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=pytorch,sklearn](https://skillicons.dev/icons?i=pytorch,sklearn)" />
-&#x20; \<img src="[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge\&logo=powerbi\&logoColor=black)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge\&logo=plotly\&logoColor=white)"/>
-\</p>
+\<p align="center">   \<img src="[https://skillicons.dev/icons?i=pytorch,sklearn](https://skillicons.dev/icons?i=pytorch,sklearn)" />   \<img src="[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge\&logo=powerbi\&logoColor=black)"/>   \<img src="[https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge\&logo=plotly\&logoColor=white)"/> \</p>
 
 ---
 
@@ -56,11 +48,7 @@
 
 ## 📈 Contribution Activity Graph
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/chikuuu072](https://github.com/chikuuu072)">
-&#x20;   \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=chikuuu072&theme=tokyo-night&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=chikuuu072\&theme=tokyo-night\&hide_border=true\&area=true)" alt="Contribution Activity Graph" width="100%"/>
-&#x20; \</a>
-\</p>
+\<p align="center">   \<a href="[https://github.com/chikuuu072](https://github.com/chikuuu072)">     \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=chikuuu072&theme=tokyo-night&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=chikuuu072\&theme=tokyo-night\&hide_border=true\&area=true)" alt="Contribution Activity Graph" width="100%"/>   \</a> \</p>
 
 ---
 
@@ -84,6 +72,5 @@
 
 \<p align="center">   ### 💫 "Learning, Building, Improving — One Commit at a Time." \</p>
 
-\<p align="center">
-&#x20; ⭐ If you like my work, consider following me!
-\</p>
+\<p align="center">   ⭐ If you like my work, consider following me! \</p>
+
